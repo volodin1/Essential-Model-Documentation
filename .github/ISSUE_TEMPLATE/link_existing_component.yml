@@ -73,6 +73,7 @@ body:
         - "cice-gsi8"
         - "cice4-0"
         - "cice5"
+        - "cice6-0-nesm"
         - "cice6-6-3-nor"
         - "cism3"
         - "cism3-nor"
@@ -89,6 +90,7 @@ body:
         - "coco-4-9"
         - "colm2014"
         - "colm2024"
+        - "echam6-3-nesm"
         - "fesim-2-7"
         - "fesim-2-8"
         - "fesim2"
@@ -129,6 +131,7 @@ body:
         - "inmocm1-0"
         - "inmom6l"
         - "inmom6m"
+        - "jsbach3-1-nesm"
         - "jules-gl9"
         - "jules-v5-3"
         - "jules-vn5-1"
@@ -171,6 +174,7 @@ body:
         - "nemo-v3-6"
         - "nemo-v4-2"
         - "nemo3-6"
+        - "nemo5-0-nesm"
         - "noah-lsm"
         - "nobmg"
         - "openifs-48r1"
@@ -181,6 +185,7 @@ body:
         - "pisces-v2"
         - "piscesv2-gas"
         - "pism-v1-2-line"
+        - "pism-v2-2-2"
         - "recom-3-1"
         - "reprobus-c-v2-0"
         - "si3-cannemo"
@@ -297,6 +302,7 @@ body:
         - "h175"
         - "h176"
         - "h177"
+        - "h178"
         - "no-horizontal"
       default: 0
     validations:
@@ -408,6 +414,9 @@ body:
         - "v184"
         - "v185"
         - "v186"
+        - "v187"
+        - "v188"
+        - "v189"
       default: 0
     validations:
       required: true
