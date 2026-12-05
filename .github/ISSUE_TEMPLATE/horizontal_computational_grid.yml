@@ -297,6 +297,11 @@ body:
         - "g286"
         - "g287"
         - "g288"
+        - "g289"
+        - "g290"
+        - "g291"
+        - "g292"
+        - "g293"
       default: 0
     validations:
       required: true
@@ -547,6 +552,11 @@ body:
         - "g286"
         - "g287"
         - "g288"
+        - "g289"
+        - "g290"
+        - "g291"
+        - "g292"
+        - "g293"
       default: 0
 
   - type: dropdown
@@ -779,6 +789,11 @@ body:
         - "g286"
         - "g287"
         - "g288"
+        - "g289"
+        - "g290"
+        - "g291"
+        - "g292"
+        - "g293"
       default: 0
 
   - type: dropdown
@@ -1011,6 +1026,11 @@ body:
         - "g286"
         - "g287"
         - "g288"
+        - "g289"
+        - "g290"
+        - "g291"
+        - "g292"
+        - "g293"
       default: 0
 
   - type: dropdown
