@@ -303,6 +303,9 @@ body:
         - "h176"
         - "h177"
         - "h178"
+        - "h179"
+        - "h180"
+        - "h181"
         - "no-horizontal"
       default: 0
     validations:
@@ -417,6 +420,7 @@ body:
         - "v187"
         - "v188"
         - "v189"
+        - "v190"
       default: 0
     validations:
       required: true
