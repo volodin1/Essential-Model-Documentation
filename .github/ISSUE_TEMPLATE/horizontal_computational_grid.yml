@@ -303,6 +303,8 @@ body:
         - "g292"
         - "g293"
         - "g294"
+        - "g295"
+        - "g296"
       default: 0
     validations:
       required: true
@@ -559,6 +561,8 @@ body:
         - "g292"
         - "g293"
         - "g294"
+        - "g295"
+        - "g296"
       default: 0
 
   - type: dropdown
@@ -797,6 +801,8 @@ body:
         - "g292"
         - "g293"
         - "g294"
+        - "g295"
+        - "g296"
       default: 0
 
   - type: dropdown
@@ -1035,6 +1041,8 @@ body:
         - "g292"
         - "g293"
         - "g294"
+        - "g295"
+        - "g296"
       default: 0
 
   - type: dropdown
